@@ -1,0 +1,28 @@
+body{
+    margin: 0;
+}
+
+header {
+    background-color: #043873;
+    height: 92px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 220px;
+}
+.logo {   
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.link {
+    color: white;
+    text-decoration: underline;
+    font-size: 18px;
+}
+
+#nav {
+    display: flex;
+    gap: 40px;
+}
